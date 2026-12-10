@@ -23,7 +23,7 @@ To use the tool, users can begin their search in one of several ways:
 
 Note that the free service is accessible by clicking on the "view free details" button under each associated entry. Clicking on other similar buttons may take users to external paid services.
 
-The site also offers functionality enabling users to search for people "near me", but to use it, you must first allow FastPeopleSearch to access your location data (which we do not recommend to do).
+The site also offers functionality enabling users to search for people "near me", but to use it, you must first allow FastPeopleSearch to access your location data (which we do not recommend).
 
 ## Cost
 
@@ -46,11 +46,11 @@ No specific requirements.
 
 ## Ethical Considerations
 
-**Privacy:** The tool can expose private information such as names, home addresses, phone numbers and email addresses, which opens the door to potential misuse.
+**Privacy:** The tool can expose private information such as names, home addresses, phone numbers and email addresses, opening the door to potential misuse.
 
 ## Tool provider
 
-The ownership of the site is not clear. The [Contact page](https://www.fastpeoplesearch.com/contact) indicates that it is associated with a Boston-based (U.S.) mailing address.
+The ownership of the site is not clear. The [Contact page](https://www.fastpeoplesearch.com/contact) indicates that it is associated with a Boston-based (US) mailing address.
 
 ## Similar tools
 
@@ -71,4 +71,4 @@ The ownership of the site is not clear. The [Contact page](https://www.fastpeopl
 | Page maintainer           |
 | ------------------------- |
 | Bellingcat volunteer team |
-| September 2026            |
+| October 2026              |
