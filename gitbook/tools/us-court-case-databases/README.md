@@ -105,7 +105,7 @@ The following states provide guides for their databases:
 
 {% column %}
 [New Hampshire](https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2021-07/nhjb-case-access-portal-general-public-user-guide.pdf)\
-[New York](https://iapps.courts.state.ny.us/webcivil/FCASFAQ)\
+[New York](https://iapps.courts.state.ny.us/ecourts/FAQ)\
 [North Carolina](https://www.nccourts.gov/services/portal-training-and-resources)\
 [North Dakota](https://www.ndcourts.gov/public-access/help)\
 [Oregon](https://www.courts.oregon.gov/services/online/Documents/Calendars-Records/recordSearchQRG.pdf)\
