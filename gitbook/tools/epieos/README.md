@@ -12,7 +12,7 @@ description: >-
 
 ## Description
 
-Epieos is a search engine that automatically searches an array of different websites for a single email address or phone number at the same time. Basic searches will return results found on Google, Gravatar, Trello, Duolingo, Strava, Vivino, Flicker, Have I Been Pwned?, and Phonechecker.
+Epieos is a search engine that automatically searches an array of different websites for a single email address or phone number at the same time. Basic searches will return results found on Google, Gravatar, Trello, Duolingo, Strava, Vivino, Flicker, [Have I Been Pwned?](https://bellingcat.gitbook.io/toolkit/more/all-tools/have-i-been-pwned), and Phonechecker.
 
 ## Cost
 
