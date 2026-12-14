@@ -57,9 +57,11 @@ The tool was created by Polish OSINT analyst Krzysztof Wosiński ([@SEINT\_pl](h
 
 [DeepFake-O-Meter](https://bellingcat.gitbook.io/toolkit/more/all-tools/deepfake-o-meter): A drag-and-drop online tool designed to pinpoint deepfake images and videos, using a variety of AI detectors.
 
+[Hiya Deepfake Voice Detector](https://bellingcat.gitbook.io/toolkit/more/all-tools/hiya-deepfake-voice-detector): A tool for detecting audio deepfakes.
+
 [InVID](https://bellingcat.gitbook.io/toolkit/more/all-tools/invid): This toolkit, which supports the verification of images, videos and audio, enables registered users to assess the probability that content has been manipulated by AI.
 
 | Page maintainer           |
 | ------------------------- |
 | Bellingcat volunteer team |
-| October 2026              |
+| December 2026             |
