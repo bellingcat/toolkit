@@ -51,7 +51,7 @@ No specific requirements.
 
 ## Tool provider
 
-The tool was created by Polish OSINT analyst Krzysztof Wosiński ([@SEINT\_pl](https://x.com/SEINT_pl))
+The tool was created by Polish OSINT analyst Krzysztof Wosiński ([@SEINT\_pl](https://x.com/SEINT_pl)).
 
 ## Similar tools
 
