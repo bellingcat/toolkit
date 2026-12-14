@@ -1,5 +1,5 @@
 ---
-updated: '2026-07-12'
+updated: '2026-12-13'
 description: Resources for research on companies in China.
 ---
 

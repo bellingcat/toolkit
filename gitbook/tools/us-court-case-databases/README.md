@@ -1,5 +1,5 @@
 ---
-updated: '2026-10-26'
+updated: '2026-12-13'
 description: State-by-state guide for researching criminal and civil court cases
 ---
 
