@@ -1,5 +1,5 @@
 ---
-updated: '2026-10-18'
+updated: '2026-12-14'
 description: >-
   DeepFake-O-Meter is an online tool designed to detect deepfake media and help
   users differentiate between genuine and manipulated content.
