@@ -8,6 +8,12 @@ description: >-
 
 # X/Twitter Advanced Search
 
+[https://x.com/search-advanced](https://x.com/search-advanced)
+
+{% hint style="info" %}
+Note:  Location operators shown below are not working reliably for us. Our recent tests returned too few results to be useful. We are monitoring and will update this entry.&#x20;
+{% endhint %}
+
 ## URL
 
 [https://x.com/search-advanced](https://x.com/search-advanced)
@@ -17,7 +23,7 @@ description: >-
 Twitter/X's built-in advanced search supports filtering by keywords, hashtags, language, author, receiver, mentions, replies, links, minimum number of replies/likes/reposts, and dates. Open the link above or navigate to this feature from the user account’s homepage, as shown in the image below.
 
 {% hint style="info" %}
-TIP: Bookmark the link above to have immediate access to the tool.
+TIP: Bookmark the link above for quick access to the tool.
 {% endhint %}
 
 <figure><img src=".gitbook/assets/ScreenRecording2024-07-18190613-ezgif.com-video-to-gif-converter.gif" alt=""><figcaption><p>In addition to clicking the link above, another way to navigate to the Advanced Search feature is shown here. First, input a search term on the search bar from your homepage. Once the results are shown, hover over "Search Filters" to the right, and click "Advanced Search".</p></figcaption></figure>
@@ -38,7 +44,7 @@ This will show posts that mention “Amsterdam” and “canals.”
 
 Example: best of both worlds
 
-It will generate results with this exact phrase.
+It will return results that include this exact phrase.
 
 {% hint style="info" %}
 It is okay not to use quotation marks for this search parameter. If you do, they will generate the same results as without quotation marks.
@@ -283,8 +289,6 @@ Guide for journalists from The Fix:
 Guides provided by X.com:
 
 [https://help.x.com/en/using-x/x-advanced-search](https://help.x.com/en/using-x/x-advanced-search)
-
-[https://developer.x.com/en/docs/twitter-api/v1/rules-and-filtering/search-operators](https://developer.x.com/en/docs/twitter-api/v1/rules-and-filtering/search-operators)
 
 ### _**Use cases**_
 
