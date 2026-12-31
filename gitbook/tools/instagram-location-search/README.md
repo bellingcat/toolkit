@@ -27,9 +27,9 @@ When looking for media from a particular location, searching for just an address
 
 This could mean the investigator will have to manually compile a list of all those possible locations and then potentially sift through the individual location tags to look for media.
 
-<figure><img src=".gitbook/assets/ScreenRecording2024-09-15195317-ezgif.com-censor (1).gif" alt="" width="563"><figcaption><p>This is an example of a post of Bayon Temple, a popular tourist destination in Siem Reap, Cambodia. However, the challenge is that when a user tags the image, various location suggestions appear. Searching for relevant media through individual location tags is inefficient and may risk excluding pertinent potential images/videos for the investigation.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/ScreenRecording2024-09-15195317-ezgif.com-censor.gif" alt="" width="563"><figcaption><p>This is an example of a post of Bayon Temple, a popular tourist destination in Siem Reap, Cambodia. However, the challenge is that when a user tags the image, various location suggestions appear. Searching for relevant media through individual location tags is inefficient and may risk excluding pertinent potential images/videos for the investigation.</p></figcaption></figure>
 
-1. This tool solves the problem of efficiency. Instagram Location Search casts a broader net by compiling all the location tags near a set of coordinates along with their respective links to Instagram’s Explore page.
+1. This tool solves the efficiency problem. Instagram Location Search casts a broader net on potential videos and images by compiling all the location tags near a set of coordinates plus their respective links to Instagram’s "Explore" page.
 2. This tool also addresses the issue of exporting data in various output formats tailored to the investigator's individual needs.
 
 <details>
@@ -51,21 +51,27 @@ For a step-by-step [video guide](https://www.youtube.com/watch?v=equWt9Dq5b0), p
 1. Download the tool.
 2. Give the tool access to Instagram.
 
-{% hint style="warning" %}
-NOTE: Giving access to your Instagram account using this tool may breach the platform’s Terms of Service. Note that it may lead to your account being suspended or flagged. Be aware of these risks before proceeding.
+Find the steps to do this here: [(Authentication steps from Bellingcat's Github) ](https://github.com/bellingcat/instagram-location-search/blob/e4045cc5b19432393c07e1270dbf5082c692d3c7/README.md#getting-instagram-cookies)&#x20;
+
+IMPORTANT: When signing in during this step, Instagram gives the user's browser access to a "session cookie" (a temporary pass that indicates an account is already logged in). Treat this like a password; don't share it.&#x20;
+
+&#x20;It is recommended that users run the command without `--cookie` . When you don't supply a cookie, the tool will automatically open Chrome to collect the cookie itself.  Leaving  `--cookie`   can linger in the command history or can recognize your device as "signed in". Using this on multiple devices may sign you out of your sessions. &#x20;
+
+{% hint style="danger" %}
+Giving access to your Instagram account using this tool may breach the platform’s Terms of Service. Note that it may lead to your account being suspended or flagged. Be aware of these risks before proceeding.
 {% endhint %}
 
 3. Find the coordinates you are interested in and input them into the tool.
 4. Use the tool to get more locations.
 5. Use the tool to create the output format you may need for your investigation. The output is generally saved in the folder specified in the query (see below).
 
-<figure><img src=".gitbook/assets/null (1).png" alt=""><figcaption><p>This is a sample query with the Instagram Location Search tool, with the different variables you can input. This query requests the tool for location tags based on the coordinates for the Bayon Temple in Siem Reap, Cambodia (violet). This is followed by the "--more" command which asks for more location tags for the coordinates (blue). This is followed by the "--map" command requesting the tool to create a map in a form of a website to help visualize these location tags. Then the query is followed by file name "Bayon.html" at the end (in yellow). This file can be found on the folder specified on the command prompt (highlighted in green)</p></figcaption></figure>
+<figure><img src=".gitbook/assets/null.png" alt=""><figcaption><p>This is a sample query with the Instagram Location Search tool, with the different variables you can input. This query requests the tool for location tags based on the coordinates for the Bayon Temple in Siem Reap, Cambodia (violet). This is followed by the "--more" command which asks for more location tags for the coordinates (blue). This is followed by the "--map" command requesting the tool to create a map in a form of a website to help visualize these location tags. Then the query is followed by file name "Bayon.html" at the end (in yellow). This file can be found on the folder specified on the command prompt (highlighted in green)</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Screenshot 2024-09-19 154029 (1).png" alt="" width="563"><figcaption><p>This is a sample map created by the tool based on the query above. Users can zoom in and out and click on each pin. Each pin represents a location tag and will contain a link to a gallery on Instagram based on the location tag.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/Screenshot 2024-09-19 154029.png" alt="" width="563"><figcaption><p>This is a sample map created by the tool based on the query above. Users can zoom in and out and click on each pin. Each pin represents a location tag and will contain a link to a gallery on Instagram based on the location tag.</p></figcaption></figure>
 
 ### Use Case
 
-1. A potential use case for this tool is for real-time security or conflict monitoring, especially on developing news. According to this [review](https://web.archive.org/web/20240419233411/https://os2int.com/toolbox/identifying-and-scraping-from-instagram-locations-with-instagram-location-search/), the tool was used to help find “media of intelligence value” while monitoring the ongoing military coup in Khartoum, Sudan.
+1. A potential use case for this tool is for real-time security or conflict monitoring, especially for developing news.&#x20;
 2. Another potential use case is looking for images of ships and other vessels on Instagram or posts by workers or crew members. A similar tool was used during the discovery phase in [Bellingcat’s Tobago oil spill investigation](https://www.bellingcat.com/news/2024/02/14/identifying-the-mystery-vessel-at-the-site-of-trinidad-tobagos-national-emergency-oil-spill/). In the same investigation, researchers identified potential employees by searching for photos tagged at a location of interest. Their followers and liked posts were also analyzed. This allowed researchers to discover additional employees who had posted pictures of the same location but hadn't geotagged them, providing additional leads.
 
 ## Cost
@@ -96,7 +102,7 @@ One of the tool's limitations is that users are required to have a fundamental k
 
 2. Potential flagging of the user account
 
-Using Bellingcat's Instagram location search tool may pose certain risks. As mentioned above, granting access to your Instagram account through this tool could potentially violate Instagram’s Terms of Service, which might result in your account being flagged or suspended. Mitigate by using a dedicated research account.
+Using Bellingcat's Instagram location search tool may pose certain risks. As mentioned above, granting access to your Instagram account through this tool could potentially violate Instagram’s Terms of Service, which might result in your account being flagged or suspended. Mitigate this risk by using a dedicated research account.
 
 ## Ethical Considerations
 
