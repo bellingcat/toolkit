@@ -10,11 +10,15 @@ description: >-
 
 ## URL
 
-[https://twitter.com/explore](https://twitter.com/explore)&#x20;
+[https://twitter.com/explore](https://twitter.com/explore)
 
 ## Description
 
 Users can discover posts from specific geographic areas by utilizing X's built-in location search tool. This feature enables targeted searches based on proximity, allowing users to find relevant content within a designated radius.
+
+{% hint style="warning" %}
+Recent tests of the location operators returned too few results to be useful. We’re monitoring the situation and will update this entry.
+{% endhint %}
 
 ### How does it work?
 
@@ -32,11 +36,11 @@ X frequently uses these two types of location data.
 
 1. Manual User-Added Location: This allows users to directly add a location to posts and is displayed below the post.
 
-<figure><img src=".gitbook/assets/Screenshot 2024-07-29 021003-marked2 (1).png" alt=""><figcaption><p>This post shows a post with an explicit location reported by the user. This location info appears at the bottom of the post. For example, we are interested in discussions about the art community around Estes Park, Colorado. On the search bar, we enter our search term "art" and the location we are interested in, "near:estes-park"</p></figcaption></figure>
+<figure><img src=".gitbook/assets/Screenshot 2024-07-29 021003-marked2.png" alt=""><figcaption><p>This post shows a post with an explicit location reported by the user. This location info appears at the bottom of the post. For example, we are interested in discussions about the art community around Estes Park, Colorado. On the search bar, we enter our search term "art" and the location we are interested in, "near:estes-park"</p></figcaption></figure>
 
 2. Profile Location: In the absence of a user-specified location, X may approximate it based on factors such as the location the user specifies on his/her account profile.
 
-<figure><img src=".gitbook/assets/Screenshot 2024-07-29 015213-marked (1).png" alt=""><figcaption><p>On the other hand, user profiles sometimes indicate where they are based as shown in this image. The platform may then use this information when generating location-based search results.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/Screenshot 2024-07-29 015213-marked.png" alt=""><figcaption><p>On the other hand, user profiles sometimes indicate where they are based as shown in this image. The platform may then use this information when generating location-based search results.</p></figcaption></figure>
 
 #### _**Location from the user's device**_
 
@@ -46,7 +50,7 @@ Users who enable location settings on their devices allow X to record their loca
 NOTE: Precise GPS geotagging was reportedly removed sometime in 2019, according to [this article](https://www.niemanlab.org/2019/06/twitter-is-turning-off-location-data-on-tweets-a-small-win-for-privacy-but-a-small-loss-for-journalists-and-researchers/). This could mean that the level of location detail now captured on X is limited.
 {% endhint %}
 
-<figure><img src=".gitbook/assets/Screenshot 2024-07-29 024311 (1).png" alt="" width="375"><figcaption><p>If you're looking to find posts near your current location, there's a quicker method available. Use the “posts near me” location feature. Here are the steps: Open X on a browser or the mobile app, and enter a hashtag or search term. Choose “Near you” under the “Location” heading to filter the search results to show only posts from nearby.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/Screenshot 2024-07-29 024311.png" alt="" width="375"><figcaption><p>If you're looking to find posts near your current location, there's a quicker method available. Use the “posts near me” location feature. Here are the steps: Open X on a browser or the mobile app, and enter a hashtag or search term. Choose “Near you” under the “Location” heading to filter the search results to show only posts from nearby.</p></figcaption></figure>
 
 ### How to use geocode location search operators
 
@@ -71,7 +75,7 @@ Open-source researchers may find this tool helpful for tracking crises and event
 * Corroborating Ground Reports: Verifying claims of incidents through geolocated content.
 * Spot relevant local conversations and identify possible local experts or leads in a location in question.
 
-However, check the limitations section of this description.&#x20;
+However, check the limitations section of this description.
 
 ## Cost
 
@@ -99,13 +103,13 @@ NOTE: Location spoofing may be mitigated by a new [feature rolled out](https://x
 This new feature doesn't currently affect the way location search works. There are no new operators that particularly search for this information. The "near:" operator (see above) still relies on indexed self-reported location on the bio page or the device's GPS location if turned on.
 {% endhint %}
 
-<figure><img src=".gitbook/assets/2025-12-04_11-28-48-ed (1).png" alt="" width="375"><figcaption><p>New feature rolled out by X to show where the account is based in. This can be acccessed by going to the user's main profile and clicking on "About this account". Please note that the "Account based in" information may continuously change.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/2025-12-04_11-28-48-ed.png" alt="" width="375"><figcaption><p>New feature rolled out by X to show where the account is based in. This can be acccessed by going to the user's main profile and clicking on "About this account". Please note that the "Account based in" information may continuously change.</p></figcaption></figure>
 
 2. **Limited Historical Data and Scarce Geo Data on Posts**
 
 Geocoded searches are more effective for recent posts. Older posts often lack location tags, reducing the volume of retrievable data. For instance, [Bellingcat found](https://www.bellingcat.com/resources/2021/05/19/geofenced-searches-on-twitter-a-case-study-detailing-south-asias-covid-crisis/) user profile location information used to georeference tweets only for the most recent week, leading to a drop in older tweet volumes. The 2021 study finds that: "user profile location information is only used to georeference tweets for the most recent week (seven to eight days, approximately). The effect of this is that recent tweet volume appears much greater than that from more than a week ago." In a separate test done by a Global Authentication Project volunteer in July 2024, the tool was tested to find historical location data. The conclusion was that this limitation still exists.
 
-Also, a vast majority of tweets do not carry geo-data. This [literature](https://link.springer.com/article/10.1007/s13278-025-01494-z) estimates about 1-3 % of posts carry geolocation data.&#x20;
+Also, a vast majority of tweets do not carry geo-data. This [literature](https://link.springer.com/article/10.1007/s13278-025-01494-z) estimates about 1-3 % of posts carry geolocation data.
 
 3. **Transparency**
 
@@ -119,11 +123,11 @@ Based on our tests, the **"near:"** search operator sometimes produces irrelevan
 
 5. **X's candidate pool of posts is limited**
 
-According to [X's own documentation](https://help.x.com/en/resources/recommender-systems/search-recommendations), when a user searches the platform, the system is designed to first recommend roughly 400-500 posts before the location filter is applied. These recommended posts also favor those with high engagement. In other words, even if a relevant post exists, it may not immediately surface because the results will recommend new posts with high engagement on an already sparse location metadata.&#x20;
+According to [X's own documentation](https://help.x.com/en/resources/recommender-systems/search-recommendations), when a user searches the platform, the system is designed to first recommend roughly 400-500 posts before the location filter is applied. These recommended posts also favor those with high engagement. In other words, even if a relevant post exists, it may not immediately surface because the results will recommend new posts with high engagement on an already sparse location metadata.
 
-6. **Search terms do not always function as location filters**&#x20;
+6. **Search terms do not always function as location filters**
 
-Based on our recent tests, "near:, "within:" and "geocode:" do not always function as location filters. The platform sometimes returns posts that mention the place name as text instead of posts from that location. NOTE: Always check whether the results are genuinely location-filtered or are keyword matches before using them in your research.&#x20;
+Based on our recent tests, "near:, "within:" and "geocode:" do not always function as location filters. The platform sometimes returns posts that mention the place name as text instead of posts from that location. NOTE: Always check whether the results are genuinely location-filtered or are keyword matches before using them in your research.
 
 ## Ethical Considerations
 
