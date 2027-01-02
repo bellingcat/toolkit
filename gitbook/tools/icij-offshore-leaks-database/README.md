@@ -120,5 +120,6 @@ International Consortium of Investigative Journalists (ICIJ). Link to detailed c
 
 | Page maintainer |
 | --------------- |
-| Anisa Shabir.   |
+| Anisa Shabir    |
 |                 |
+
