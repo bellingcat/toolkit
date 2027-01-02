@@ -169,14 +169,14 @@ To effectively use Google Maps, especially for beginners or those looking to ref
 
 **Tutorials and Articles**
 
-* ‘Create Custom Maps in Google Maps’ (no date) _Berkeley Advanced Media Institute_. Available at: [https://multimedia.journalism.berkeley.edu/tutorials/create-custom-maps-in-google-maps/](https://multimedia.journalism.berkeley.edu/tutorials/create-custom-maps-in-google-maps/) (Accessed: 30 August 2026).
-* _How to keep using Google Maps even when your phone is offline_ (2023) _Google_. Available at: [https://blog.google/products/maps/google-maps-offline/](https://blog.google/products/maps/google-maps-offline/) (Accessed: 30 August 2026).
-* Toler, A. (2020) _How (Not) To Report On Russian Disinformation_, _Bellingcat_. Available at: [https://www.bellingcat.com/resources/how-tos/2020/04/15/how-not-to-report-on-russian-disinformation/](https://www.bellingcat.com/resources/how-tos/2020/04/15/how-not-to-report-on-russian-disinformation/) (Accessed: 30 August 2026).
-* Youri (2018) ‘How to tell the geolocation of places based on old sources using OSINT — a case study’, _Quiztime_, 2 November. Available at: [https://medium.com/quiztime/how-to-tell-the-geolocation-of-places-based-on-old-sources-using-osint-a-case-study-e44e0faed388](https://medium.com/quiztime/how-to-tell-the-geolocation-of-places-based-on-old-sources-using-osint-a-case-study-e44e0faed388) (Accessed: 30 August 2026).
+* ‘Create Custom Maps in Google Maps’ (no date) _Berkeley Advanced Media Institute_. Available at: [https://multimedia.journalism.berkeley.edu/tutorials/create-custom-maps-in-google-maps/](https://multimedia.journalism.berkeley.edu/tutorials/create-custom-maps-in-google-maps/) (Accessed: 2 January 2027).
+* _How to keep using Google Maps even when your phone is offline_ (2023) _Google_. Available at: [https://blog.google/products/maps/google-maps-offline/](https://blog.google/products/maps/google-maps-offline/) (Accessed: 2 January 2027).
+* Toler, A. (2020) _How (Not) To Report On Russian Disinformation_, _Bellingcat_. Available at: [https://www.bellingcat.com/resources/how-tos/2020/04/15/how-not-to-report-on-russian-disinformation/](https://www.bellingcat.com/resources/how-tos/2020/04/15/how-not-to-report-on-russian-disinformation/) (Accessed: 2 January 2027).
+* Youri (2018) ‘How to tell the geolocation of places based on old sources using OSINT — a case study’, _Quiztime_, 2 November. Available at: [https://medium.com/quiztime/how-to-tell-the-geolocation-of-places-based-on-old-sources-using-osint-a-case-study-e44e0faed388](https://medium.com/quiztime/how-to-tell-the-geolocation-of-places-based-on-old-sources-using-osint-a-case-study-e44e0faed388) (Accessed: 2 January 2027).
 
 **Video Tutorials**
 
-* _10 Minute Tip: Google Maps for OSINT_ (2020). Available at: [https://www.youtube.com/watch?v=n\_kJJXoLo8I](https://www.youtube.com/watch?v=n_kJJXoLo8I) (Accessed: 30 August 2026).
+* _10 Minute Tip: Google Maps for OSINT_ (2020). Available at: [https://www.youtube.com/watch?v=n\_kJJXoLo8I](https://www.youtube.com/watch?v=n_kJJXoLo8I) (Accessed: 2 January 2027).
 
 #### Developer Resources
 
